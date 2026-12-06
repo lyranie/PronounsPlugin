@@ -1,9 +1,9 @@
 name: PronounsPlugin
-version: 3.5.1
+version: 4.0.0
 main: com.quietterminal.pronounsplugin.PronounsPlugin
-author: KohanMathers
+author: KohanMathers, lyranie
 description: A plugin for managing player pronouns with gradient support
-api-version: '26.1'
+api-version: '26.3'
 softdepend: [PlaceholderAPI]
 
 commands:
