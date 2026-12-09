@@ -3,7 +3,7 @@ version: 4.0.0
 main: com.quietterminal.pronounsplugin.PronounsPlugin
 author: KohanMathers, lyranie
 description: A plugin for managing player pronouns with gradient support
-api-version: '26.3'
+api-version: '26.4'
 softdepend: [PlaceholderAPI]
 
 commands:
